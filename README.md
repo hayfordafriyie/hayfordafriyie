@@ -17,7 +17,6 @@
 
 <br/>
 
-[![committers.top rank badge: Hayford Afriyie, #23 in Ghana by contributions over the last year](https://user-badge.committers.top/ghana_private/hayfordafriyie.svg)](https://user-badge.committers.top/ghana_private/hayfordafriyie)
 
 </div>
 
